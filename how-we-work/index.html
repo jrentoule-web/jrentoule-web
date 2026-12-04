@@ -68,6 +68,13 @@
     .statement .values { margin-top: clamp(3.5rem, 7vw, 6rem); }
     .fit ul { margin-top: 2rem; }
     .faq h2 { margin-bottom: 1.6rem; }
+    /* Step 06: what the PSA gives you, and the three pricing stages */
+    .detail__list { max-width: 52ch; border-bottom: 1px solid var(--line); }
+    .detail__list li { position: relative; padding: 0.55rem 0 0.55rem 1.4rem; border-top: 1px solid var(--line); font-size: 0.95rem; line-height: 1.5; }
+    .detail__list li::before { content: ''; position: absolute; left: 0; top: 1.15rem; width: 0.65rem; height: 1px; background: var(--gold); }
+    .detail__body > p.detail__note { font-size: 0.85rem; line-height: 1.55; color: var(--muted); }
+    .facts--stages dd { font-family: var(--serif); font-size: 1.15rem; font-weight: 400; line-height: 1.2; }
+    .facts--stages dd small { display: block; margin-top: 0.25rem; font-family: var(--sans); font-size: 0.78rem; font-weight: 500; color: var(--muted); }
   </style>
 
   <script type="application/ld+json">
@@ -79,7 +86,7 @@
     "author": { "@type": "Person", "name": "Jeff Rentoule", "jobTitle": "Director & Licensed Builder", "url": "https://rentouleprojects.com" },
     "publisher": { "@type": "Organization", "name": "Rentoule Projects", "url": "https://rentouleprojects.com", "logo": { "@type": "ImageObject", "url": "https://rentouleprojects.com/assets/logo-main-black.png" } },
     "datePublished": "2026-08-23",
-    "dateModified": "2026-11-08",
+    "dateModified": "2026-12-04",
     "mainEntityOfPage": { "@type": "WebPage", "@id": "https://rentouleprojects.com/how-we-work/" },
     "image": "https://rentouleprojects.com/assets/weetangera-stairs.jpg"
   }
@@ -183,7 +190,7 @@
           <button class="stop" role="tab" id="s1" aria-controls="p1" aria-selected="true" data-phase="1"><span class="stop__n">01</span><span class="stop__t">Enquiry</span></button>
           <button class="stop" role="tab" id="s2" aria-controls="p2" aria-selected="false" tabindex="-1" data-phase="1"><span class="stop__n">02</span><span class="stop__t">Discovery call</span></button>
           <button class="stop" role="tab" id="s3" aria-controls="p3" aria-selected="false" tabindex="-1" data-phase="1"><span class="stop__n">03</span><span class="stop__t">Site consultation</span></button>
-          <button class="stop" role="tab" id="s4" aria-controls="p4" aria-selected="false" tabindex="-1" data-phase="1"><span class="stop__n">04</span><span class="stop__t">Ballpark proposal</span></button>
+          <button class="stop" role="tab" id="s4" aria-controls="p4" aria-selected="false" tabindex="-1" data-phase="1"><span class="stop__n">04</span><span class="stop__t">Ballpark Estimate</span></button>
           <button class="stop stop--psa" role="tab" id="s5" aria-controls="p5" aria-selected="false" tabindex="-1" data-phase="2"><span class="stop__n">05</span><span class="stop__t">Preliminary Services Agreement</span></button>
           <button class="stop stop--psa" role="tab" id="s6" aria-controls="p6" aria-selected="false" tabindex="-1" data-phase="2"><span class="stop__n">06</span><span class="stop__t">Design, selections &amp; pricing</span></button>
           <button class="stop" role="tab" id="s7" aria-controls="p7" aria-selected="false" tabindex="-1" data-phase="2"><span class="stop__n">07</span><span class="stop__t">Fixed-price contract</span></button>
@@ -210,23 +217,31 @@
               <dl class="facts"><div><dt>Time</dt><dd>About an hour on site</dd></div><div><dt>Cost</dt><dd>Free</dd></div><div><dt>Bring</dt><dd>Any drawings or sketches</dd></div></dl></div>
           </div>
           <div class="detail__panel" role="tabpanel" id="p4" aria-labelledby="s4">
-            <div class="detail__big"><span class="detail__phase">Phase 01 &middot; Get to know each other</span><div><span class="detail__num" aria-hidden="true">04</span><h3>Ballpark proposal</h3></div></div>
-            <div class="detail__body"><p>A category-level price range for your scope, with what&rsquo;s included, an indicative timeline and the fee for your Preliminary Services Agreement (PSA, step 5). We send the ballpark the evening before we meet, then walk you through the numbers and the levers that change them.</p>
+            <div class="detail__big"><span class="detail__phase">Phase 01 &middot; Get to know each other</span><div><span class="detail__num" aria-hidden="true">04</span><h3>Ballpark Estimate</h3></div></div>
+            <div class="detail__body"><p>Initial feasibility pricing based on our early understanding of your project: a category-level price range, what&rsquo;s included, an indicative timeline and the fee for your Preliminary Services Agreement (PSA, step 5). We send your Ballpark Estimate the evening before we meet, then walk you through the numbers and the levers that change them.</p>
               <dl class="facts"><div><dt>Time</dt><dd>Usually within two weeks</dd></div><div><dt>Cost</dt><dd>Free</dd></div><div><dt>You get</dt><dd>A clear picture of where you stand</dd></div></dl></div>
           </div>
           <div class="detail__panel" role="tabpanel" id="p5" aria-labelledby="s5">
             <div class="detail__big"><span class="detail__phase">Phase 02 &middot; Plan &amp; price</span><div><span class="detail__num" aria-hidden="true">05</span><h3>Preliminary Services Agreement</h3></div></div>
-            <div class="detail__body"><p>A written agreement for the pre-construction work needed to turn your ballpark into a fixed-price contract. Your fee is quoted in writing before you sign.</p>
+            <div class="detail__body"><p>A written agreement that engages us to bring practical building expertise to the whole pre-construction process. While your design is still developing, you have a builder&rsquo;s view on buildability, construction methods, materials, selections and cost, so decisions are made with the build in mind, through to your Detailed Fixed-Price Quote. Your fee is quoted in writing before you sign.</p>
               <dl class="facts"><div><dt>Cost</dt><dd>PSA fee</dd></div><div><dt>If you proceed</dt><dd>Credited in full against your contract</dd></div><div><dt>Includes</dt><dd>Your client portal</dd></div></dl></div>
           </div>
           <div class="detail__panel" role="tabpanel" id="p6" aria-labelledby="s6">
             <div class="detail__big"><span class="detail__phase">Phase 02 &middot; Plan &amp; price</span><div><span class="detail__num" aria-hidden="true">06</span><h3>Design, selections &amp; pricing</h3></div></div>
-            <div class="detail__body"><p>Design is resolved, consultants are coordinated, selections are made and trades price the real scope, largely in parallel. <a href="#psa" class="inline-link">See how it fits together.</a></p>
-              <dl class="facts"><div><dt>Time</dt><dd>Depends on scope and design</dd></div><div><dt>Selections</dt><dd>Made in person, cost discussed as you go</dd></div><div><dt>Tracked in</dt><dd>Your client portal</dd></div></dl></div>
+            <div class="detail__body"><p>Design, consultants, selections and pricing move forward together, with us at the table as decisions are made. <a href="#psa" class="inline-link">See how it fits together.</a></p>
+              <ul class="detail__list">
+                <li>Builder input into design decisions, materials and construction methods</li>
+                <li>Advice on the cost of your selections, and of the alternatives worth considering</li>
+                <li>A Developed Estimate once plans are resolved enough, as a budget checkpoint before you invest in detailed interior selections</li>
+                <li>Coordination of selections and documentation</li>
+                <li>Pricing refined step by step into your Detailed Fixed-Price Quote</li>
+              </ul>
+              <p class="detail__note">The Developed Estimate is an estimate, not a fixed or contract price. Your price is fixed when you sign the building contract, based on your Detailed Fixed-Price Quote.</p>
+              <dl class="facts facts--stages" aria-label="Three stages of pricing"><div><dt>Pricing 01</dt><dd>Ballpark Estimate<small>Step 04, feasibility</small></dd></div><div><dt>Pricing 02</dt><dd>Developed Estimate<small>During the PSA</small></dd></div><div><dt>Pricing 03</dt><dd>Detailed Fixed-Price Quote<small>Before your contract</small></dd></div></dl></div>
           </div>
           <div class="detail__panel" role="tabpanel" id="p7" aria-labelledby="s7">
             <div class="detail__big"><span class="detail__phase">Phase 02 &middot; Plan &amp; price</span><div><span class="detail__num" aria-hidden="true">07</span><h3>Fixed-price contract</h3></div></div>
-            <div class="detail__body"><p>You receive the final quote, construction program and payment schedule. If it&rsquo;s over budget, we adjust scope together before you commit. Once signed, the contract price is fixed, and any change to scope is handled through a written variation you approve before the work happens.</p>
+            <div class="detail__body"><p>You receive your Detailed Fixed-Price Quote, construction program and payment schedule. If it&rsquo;s over budget, we adjust scope together before you commit. Once signed, the contract price is fixed, and any change to scope is handled through a written variation you approve before the work happens.</p>
               <dl class="facts"><div><dt>Contract</dt><dd>Master Builders (MBA) or HIA standard contract</dd></div><div><dt>Deposit</dt><dd>10% on signing</dd></div><div><dt>Also locks in</dt><dd>Your build slot</dd></div></dl></div>
           </div>
           <div class="detail__panel" role="tabpanel" id="p8" aria-labelledby="s8">
@@ -258,7 +273,7 @@
         </div>
 
         <figure class="lanes" id="lanes" aria-labelledby="lanes-cap">
-          <figcaption id="lanes-cap" class="sr">Diagram: during the Preliminary Services Agreement, design development, consultant coordination, selections and detailed pricing run in overlapping streams leading to a fixed-price contract. Where required, Building Approval is lodged during this period. Indicative only, not to scale.</figcaption>
+          <figcaption id="lanes-cap" class="sr">Diagram: during the Preliminary Services Agreement, design development, consultant coordination, selections and detailed pricing run in overlapping streams with a Developed Estimate along the way and a Detailed Fixed-Price Quote before the fixed-price contract. Where required, Building Approval is lodged during this period. Indicative only, not to scale.</figcaption>
           <div class="lanes__grid" aria-hidden="true">
             <span class="lane__name">Design development</span><span class="lane__track"><i class="lane__bar" style="--l:0%;--r:38%;--i:0"></i></span>
             <span class="lane__name">Consultants</span><span class="lane__track"><i class="lane__bar" style="--l:8%;--r:20%;--i:1"></i></span>
@@ -267,12 +282,12 @@
             <span class="lane__name">Building Approval<small>Where required</small></span><span class="lane__track"><i class="lane__bar lane__bar--opt" style="--l:52%;--r:0%;--i:4"></i></span>
             <span class="lanes__end"><span class="lock"><span class="lock__d"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="10" rx="1.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><span><strong>Fixed price</strong><small>Contract signed</small></span></span></span>
           </div>
-          <div class="lanes__axis" aria-hidden="true"><span></span><span><span>PSA signed</span><span>Final quote</span></span><span></span></div>
+          <div class="lanes__axis" aria-hidden="true"><span></span><span><span>PSA signed</span><span>Developed Estimate</span><span>Detailed Fixed-Price Quote</span></span><span></span></div>
           <p class="lanes__note">Indicative only. Durations and overlaps vary from project to project, and approval may be issued before or after the contract is signed.</p>
         </figure>
 
         <div class="psa-facts">
-          <div><b>Design, <em>tested for cost</em></b><p>We work alongside your architect or designer, giving buildability and cost input as the drawings develop.</p></div>
+          <div><b>Design, <em>tested for cost</em></b><p>We work alongside your architect or designer, giving input on buildability, construction methods, materials and cost as the drawings develop.</p></div>
           <div><b>Selections, <em>in person</em></b><p>Cost-carrying choices are made at trade suppliers, with your architect, an interior designer or with us.</p></div>
           <div><b>Consultants, <em>coordinated</em></b><p>We brief and coordinate the engineers, surveyors, energy assessors and certifier your project needs.</p></div>
         </div>
@@ -433,7 +448,7 @@
         <figure class="vq" style="margin:2.6rem auto 0;max-width:46rem;text-align:center"><blockquote>&ldquo;To have a builder that they can come to and have any discussions with throughout the whole journey, it&rsquo;s super important.&rdquo;</blockquote><figcaption>From our brand video</figcaption></figure>
         <div class="portal__points">
           <div class="rv"><b>One place to look</b><p>Progress, documents and decisions together, instead of scattered across emails and phone calls.</p></div>
-          <div class="rv"><b>Fewer surprises</b><p>Decisions are made and recorded as you go, so the final quote reflects choices you&rsquo;ve already seen.</p></div>
+          <div class="rv"><b>Fewer surprises</b><p>Decisions are made and recorded as you go, so your Detailed Fixed-Price Quote reflects choices you&rsquo;ve already seen.</p></div>
           <div class="rv"><b>A clear record</b><p>Approved selections feed the specification, giving you, us and our trades the same reference.</p></div>
         </div>
         <p class="portal__included"><span aria-hidden="true"></span>Included with your Preliminary Services Agreement. Not software we sell, part of how we work.</p>
@@ -451,8 +466,8 @@
         </div>
 
         <div class="ledger">
-          <div class="tile tile--free rv"><span class="tile__when">Steps 01 to 04</span><span class="tile__amt">Free</span><p>Enquiry, discovery call, site consultation and your ballpark proposal.</p></div>
-          <div class="tile tile--psa rv"><span class="tile__when">Step 05 &middot; Pre-construction</span><span class="tile__amt">PSA fee</span><p>Set according to your project and quoted in writing with your ballpark, before you sign.</p><p class="credit">Credited in full against your building contract if you proceed. If you don&rsquo;t, it stands alone.</p></div>
+          <div class="tile tile--free rv"><span class="tile__when">Steps 01 to 04</span><span class="tile__amt">Free</span><p>Enquiry, discovery call, site consultation and your Ballpark Estimate.</p></div>
+          <div class="tile tile--psa rv"><span class="tile__when">Step 05 &middot; Pre-construction</span><span class="tile__amt">PSA fee</span><p>Set according to your project and quoted in writing with your Ballpark Estimate, before you sign.</p><p class="credit">Credited in full against your building contract if you proceed. If you don&rsquo;t, it stands alone.</p></div>
           <div class="tile rv"><span class="tile__when">During the PSA</span><span class="tile__amt">Consultants</span><p>Architect or designer, engineer, surveyor, energy assessor and certifier fees are generally paid by you directly, separate to the PSA.</p></div>
           <div class="tile tile--dark rv"><span class="tile__when">Contract signed</span><span class="tile__amt">10% deposit</span><p>Then progress claims tied to construction milestones in your payment schedule.</p></div>
           <div class="tile rv"><span class="tile__when">During construction</span><span class="tile__amt">Variations</span><p>Changes to scope are written up and priced for your approval before the work happens.</p></div>
@@ -500,7 +515,7 @@
           <div class="range">
             <span>Most of our clients invest</span>
             <b>$300k to $900k</b>
-            <p>and some projects are considerably larger. Your ballpark shows where yours is likely to sit.</p>
+            <p>and some projects are considerably larger. Your Ballpark Estimate shows where yours is likely to sit.</p>
           </div>
         </div>
 
@@ -511,12 +526,12 @@
             <p>A quote off drawings alone has to guess at everything the drawings don&rsquo;t say: selections, consultant requirements, site details. The PSA replaces those guesses with real decisions and trade pricing, so the fixed price is based on your actual project.</p>
           </details>
           <details>
-            <summary>What if the final quote is over budget?<i aria-hidden="true"></i></summary>
-            <p>We scale back together, by adjusting scope or looking at alternatives on the biggest cost lines. That checkpoint exists so it happens before you&rsquo;re committed to a contract.</p>
+            <summary>What if the price comes in over budget?<i aria-hidden="true"></i></summary>
+            <p>We scale back together, by adjusting scope or looking at alternatives on the biggest cost lines. The Developed Estimate is the first checkpoint, before you invest in detailed interior selections. The Detailed Fixed-Price Quote is the second, before you&rsquo;re committed to a contract.</p>
           </details>
           <details>
             <summary>How long before construction starts?<i aria-hidden="true"></i></summary>
-            <p>It depends on the scope, how much design work is needed and whether Building Approval is required. Your ballpark proposal includes an indicative timeline for your project.</p>
+            <p>It depends on the scope, how much design work is needed and whether Building Approval is required. Your Ballpark Estimate includes an indicative timeline for your project.</p>
           </details>
           <details>
             <summary>We already have an architect. Is that a problem?<i aria-hidden="true"></i></summary>
